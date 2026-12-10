@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>九份月夜・阿妹茶樓 即時光層與 3D 重打光 Demo</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="stage-wrap" id="stageWrap">
+        <canvas id="glCanvas"></canvas>
+        <div class="stage-badge" id="stageBadge">
+          <span class="badge-dot"></span>
+          <span id="stageStatus">左右拖曳調整月亮軌道位置・滾輪調整月亮大小</span>
+        </div>
+        <div class="stage-actions">
+          <button id="btnAutoShow" class="pill primary" type="button">自動演繹 Demo</button>
+          <button id="btnRecord" class="pill" type="button">錄製 1080p 影片</button>
+          <button id="btnModeCinema" class="pill active" type="button">電影寫真</button>
+          <button id="btnModeDepth" class="pill" type="button">深度圖</button>
+          <button id="btnModeNormal" class="pill" type="button">法線圖</button>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <header class="panel-head">
+          <div>
+            <h1>九份・阿妹茶樓</h1>
+            <p class="subtitle">單張照片光層分解 ＋ 山城月光即時重打光 · <a class="brand-inline" href="https://mangagenai.com" target="_blank" rel="noopener noreferrer">MangaGenAI</a></p>
+          </div>
+          <div class="quick-btns">
+            <button id="btnAllOn" type="button" class="mini">全開</button>
+            <button id="btnAllOff" type="button" class="mini">全關</button>
+          </div>
+        </header>
+
+        <section class="group">
+          <div class="group-title">實景獨立光源（7 組光層差分）</div>
+          <div id="lightList" class="light-list"></div>
+        </section>
+
+        <section class="group">
+          <div class="group-title">山城滿月軌道（左右拖曳畫面或自動運行）</div>
+          <div class="row">
+            <label class="toggle-line">
+              <input id="chkMoon" type="checkbox" checked />
+              <span>顯示滿月</span>
+            </label>
+            <label class="toggle-line">
+              <input id="chkMoonOrbit" type="checkbox" checked />
+              <span>軌道自動移動</span>
+            </label>
+          </div>
+          <div class="row">
+            <span style="font-size:12px;color:#8b95a7">月色色溫</span>
+            <div class="swatches" id="moonColors">
+              <button type="button" class="swatch active" data-color="#d6e8ff" style="background:#d6e8ff" title="銀白滿月"></button>
+              <button type="button" class="swatch" data-color="#ffe0a3" style="background:#ffe0a3" title="暖金秋月"></button>
+              <button type="button" class="swatch" data-color="#8ec5ff" style="background:#8ec5ff" title="薄霧藍月"></button>
+              <button type="button" class="swatch" data-color="#ff7a59" style="background:#ff7a59" title="緋紅血月"></button>
+            </div>
+          </div>
+          <label class="slider-row">
+            <span>軌道位置（基隆山升起 → 茶樓西沉）</span>
+            <span class="val" id="valMoonPhase">42%</span>
+            <input id="rngMoonPhase" type="range" min="0" max="1" step="0.005" value="0.42" />
+          </label>
+          <label class="slider-row">
+            <span>月光強度</span>
+            <span class="val" id="valMoonPower">0.90</span>
+            <input id="rngMoonPower" type="range" min="0" max="1.8" step="0.05" value="0.90" />
+          </label>
+          <label class="slider-row">
+            <span>月亮大小</span>
+            <span class="val" id="valMoonSize">100%</span>
+            <input id="rngMoonSize" type="range" min="0.018" max="0.072" step="0.002" value="0.036" />
+          </label>
+        </section>
+
+        <section class="group">
+          <div class="group-title">九份月夜環境與鏡頭</div>
+          <label class="slider-row">
+            <span>夜色壓暗（天光環境）</span>
+            <span class="val" id="valNight">88%</span>
+            <input id="rngNight" type="range" min="0.12" max="1.0" step="0.01" value="0.88" />
+          </label>
+          <label class="slider-row">
+            <span>基隆山嵐霧氣</span>
+            <span class="val" id="valFog">34%</span>
+            <input id="rngFog" type="range" min="0" max="1.0" step="0.02" value="0.34" />
+          </label>
+          <label class="slider-row">
+            <span>屋頂瓦片月光反光</span>
+            <span class="val" id="valWet">72%</span>
+            <input id="rngWet" type="range" min="0" max="1.0" step="0.02" value="0.72" />
+          </label>
+          <label class="slider-row">
+            <span>高光輝光 Bloom</span>
+            <span class="val" id="valBloom">35%</span>
+            <input id="rngBloom" type="range" min="0" max="1.0" step="0.02" value="0.35" />
+          </label>
+        </section>
+
+        <section class="promo-card">
+          <div class="promo-kicker">MANGAGENAI STUDIO</div>
+          <div class="promo-title">想直接上傳自己的照片玩即時打光與光場對焦？</div>
+          <p class="promo-desc">免寫程式，直接在瀏覽器體驗 AI 照片重打光、電影景深拉焦與分層排版。</p>
+          <a class="promo-cta" href="https://mangagenai.com" target="_blank" rel="noopener noreferrer">前往 MangaGenAI (mangagenai.com)</a>
+        </section>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

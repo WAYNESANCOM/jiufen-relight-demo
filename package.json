@@ -1,0 +1,22 @@
+{
+  "name": "jiufen-relight-demo",
+  "description": "Jiufen A-Mei Teahouse real-time light-layer decomposition, nightfall-to-moonrise timelapse, and 3D moonlight relighting demo",
+  "homepage": "https://mangagenai.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5179",
+    "build": "vite build",
+    "preview": "vite preview --port 5179"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.175.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

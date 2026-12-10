@@ -1,0 +1,64 @@
+{
+  "base": "./raw/base_night.jpg",
+  "depth": "./raw/depth_map.jpg",
+  "normal": "./raw/normal_map.jpg",
+  "outDir": "./public/assets",
+  "lights": [
+    {
+      "id": "lanterns",
+      "label": "屋簷大紅燈籠",
+      "sub": "Crimson Eaves Lanterns",
+      "kind": "lantern",
+      "path": "./raw/off_lanterns.jpg",
+      "roi": [0.40, 0.22, 0.99, 0.86]
+    },
+    {
+      "id": "win3f",
+      "label": "三樓茶室窗光",
+      "sub": "3F Teahouse Windows",
+      "kind": "tungsten",
+      "path": "./raw/off_win3f.jpg",
+      "roi": [0.58, 0.24, 0.98, 0.48]
+    },
+    {
+      "id": "win2f",
+      "label": "二樓茶室窗光",
+      "sub": "2F Teahouse Windows",
+      "kind": "tungsten",
+      "path": "./raw/off_win2f.jpg",
+      "roi": [0.44, 0.45, 0.98, 0.68]
+    },
+    {
+      "id": "fairy",
+      "label": "花槽星光燈串",
+      "sub": "Ivy Planter Fairy Lights",
+      "kind": "fairy",
+      "path": "./raw/off_fairy.jpg",
+      "roi": [0.42, 0.35, 0.98, 0.72]
+    },
+    {
+      "id": "terrace",
+      "label": "左側露天茶座",
+      "sub": "Open-Air Terrace & Sign",
+      "kind": "neon",
+      "path": "./raw/off_terrace.jpg",
+      "roi": [0.18, 0.28, 0.62, 0.66]
+    },
+    {
+      "id": "entrance",
+      "label": "一樓玄關大門",
+      "sub": "1F Golden Entrance",
+      "kind": "tungsten",
+      "path": "./raw/off_entrance.jpg",
+      "roi": [0.72, 0.68, 0.95, 1.00]
+    },
+    {
+      "id": "shop",
+      "label": "左下冷白店窗",
+      "sub": "Lower-Left Cool Fluorescent",
+      "kind": "fluorescent",
+      "path": "./raw/off_shop.jpg",
+      "roi": [0.22, 0.74, 0.56, 1.00]
+    }
+  ]
+}

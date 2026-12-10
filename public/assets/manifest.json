@@ -1,0 +1,197 @@
+{
+  "width": 1344,
+  "height": 756,
+  "depthMin": 0.3,
+  "depthMax": 100.0,
+  "lights": [
+    {
+      "id": "lanterns",
+      "label": "屋簷大紅燈籠",
+      "sub": "Crimson Eaves Lanterns",
+      "kind": "lantern",
+      "file": "/assets/light_lanterns.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "maxVal": 0.98967,
+      "keptComponents": 44,
+      "center": [
+        0.701,
+        0.5094
+      ],
+      "color": [
+        1.0,
+        0.099,
+        0.035
+      ]
+    },
+    {
+      "id": "win3f",
+      "label": "三樓茶室窗光",
+      "sub": "3F Teahouse Windows",
+      "kind": "tungsten",
+      "file": "/assets/light_win3f.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.9826
+      ],
+      "maxVal": 0.99788,
+      "keptComponents": 2,
+      "center": [
+        0.8047,
+        0.3307
+      ],
+      "color": [
+        1.0,
+        0.554,
+        0.287
+      ]
+    },
+    {
+      "id": "win2f",
+      "label": "二樓茶室窗光",
+      "sub": "2F Teahouse Windows",
+      "kind": "tungsten",
+      "file": "/assets/light_win2f.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.9809
+      ],
+      "maxVal": 0.99881,
+      "keptComponents": 5,
+      "center": [
+        0.7727,
+        0.5412
+      ],
+      "color": [
+        1.0,
+        0.663,
+        0.421
+      ]
+    },
+    {
+      "id": "fairy",
+      "label": "花槽星光燈串",
+      "sub": "Ivy Planter Fairy Lights",
+      "kind": "fairy",
+      "file": "/assets/light_fairy.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.9818
+      ],
+      "maxVal": 1.0,
+      "keptComponents": 19,
+      "center": [
+        0.716,
+        0.5057
+      ],
+      "color": [
+        1.0,
+        0.712,
+        0.341
+      ]
+    },
+    {
+      "id": "terrace",
+      "label": "左側露天茶座",
+      "sub": "Open-Air Terrace & Sign",
+      "kind": "neon",
+      "file": "/assets/light_terrace.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.9844
+      ],
+      "maxVal": 0.99848,
+      "keptComponents": 4,
+      "center": [
+        0.3818,
+        0.4853
+      ],
+      "color": [
+        1.0,
+        0.559,
+        0.221
+      ]
+    },
+    {
+      "id": "entrance",
+      "label": "一樓玄關大門",
+      "sub": "1F Golden Entrance",
+      "kind": "tungsten",
+      "file": "/assets/light_entrance.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.9829
+      ],
+      "maxVal": 1.0,
+      "keptComponents": 1,
+      "center": [
+        0.8198,
+        0.8266
+      ],
+      "color": [
+        1.0,
+        0.51,
+        0.167
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "左下冷白店窗",
+      "sub": "Lower-Left Cool Fluorescent",
+      "kind": "fluorescent",
+      "file": "/assets/light_shop.png",
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "gains": [
+        1.0,
+        1.0,
+        0.988
+      ],
+      "maxVal": 1.0,
+      "keptComponents": 2,
+      "center": [
+        0.3787,
+        0.9199
+      ],
+      "color": [
+        1.0,
+        0.907,
+        0.762
+      ]
+    }
+  ]
+}
